@@ -1,0 +1,196 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.inter{
+	font-family: "Inter", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 400;
+	font-style: normal;
+}
+
+body{
+	font-family: inter;
+	background-color: #282323;
+}
+
+#header-information{
+	background-color: #282323;
+	text-align: center;
+	padding: 20px;
+}
+
+main{
+	color: white;
+	background-color: #282323;
+	padding: 20px;
+}
+
+#circleeone{
+	width: 20vw;
+	height: 20vw;
+	max-width: 266px;
+	max-height: 266px;
+}
+
+#circleefour{
+	width: 15vw;
+	height: 15vw;
+	max-width: 193px;
+	max-height: 193px;
+	background-color: #794040;
+	border-radius: 50%;
+}
+
+#circleefive{
+	width: 10vw;
+	height: 10vw;
+	max-width: 122px;
+	max-height: 122px;
+	background-color: #794040;
+	margin-top: 10px;
+	margin-left: auto;
+	border-radius: 50%;
+}
+
+#cybersecurity-container{
+	margin: 80px auto;
+	border-radius: 40px;
+	background-color: #301414;
+	width: 90%;
+	max-width: 1035px;
+	font-size: clamp(16px, 2vw, 24px);
+	padding: 20px;
+}
+
+#cybersecurity-text-one{
+	padding-top: 24px;
+	text-align: right;
+}
+
+#cybersecurity-text-two{
+	padding: 20px 0;
+}
+
+#header-text{
+	font-size: clamp(28px, 5vw, 48px);
+	color:white;
+	margin-top: 120px;
+}
+
+#how-to-text{
+	text-align: center;
+	font-size: clamp(24px, 4vw, 40px);
+	margin: 30px 0;
+}
+
+#main-info-how-to{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 20px;
+}
+
+#first-container-main-info-how-to,
+#second-container-main-info-how-to{
+	width: 100%;
+	max-width: 506px;
+	border-radius: 40px;
+	background-color: #301414;
+	font-size: clamp(16px, 2vw, 24px);
+}
+
+#first-container-main-info-how-to{
+	min-height: 400px;
+	padding: 20px;
+}
+
+#second-container-main-info-how-to{
+	min-height: 300px;
+	padding: 20px;
+}
+
+#one,
+#two,
+#three{
+	padding: 20px;
+}
+
+#need-to-know{
+	text-align: center;
+	background-color: #301414;
+	width: 90%;
+	max-width: 1035px;
+	border-radius: 40px;
+	margin: 60px auto;
+	font-size: clamp(16px, 2vw, 24px);
+	padding: 20px;
+}
+
+#need-to-know-first-text{
+	padding-top: 20px;
+}
+
+#need-to-know-second-text{
+	padding-top: 10px;
+}
+
+#how-to-fishing-link{
+	margin-top: 60px;
+}
+
+#how-to-fishing-link-text{
+	font-size: clamp(20px, 3vw, 32px);
+	text-align: center;
+}
+
+#first-container-how-to-fishing-link,
+#second-container-how-to-fishing-link{
+	width: 90%;
+	max-width: 1035px;
+	border-radius: 40px;
+	background-color: #301414;
+	margin: 40px auto;
+	padding: 20px;
+}
+
+#key,
+#short-link,
+#domen{
+	font-size: clamp(20px, 3vw, 40px);
+	padding-top: 30px;
+}
+
+#domen-example,
+#http-https,
+#short-links{
+	font-size: clamp(16px, 2.5vw, 32px);
+	padding-top: 15px;
+	padding-left: 20px;
+}
+
+#alert{
+	font-size: clamp(20px, 3vw, 40px);
+	padding-top: 40px;
+}
+
+@media (max-width: 768px){
+	#header-text{
+		margin-top: 60px;
+	}
+
+	#cybersecurity-container{
+		margin-top: 40px;
+	}
+
+	#need-to-know{
+		margin-top: 40px;
+	}
+
+	#first-container-how-to-fishing-link,
+	#second-container-how-to-fishing-link{
+		margin-top: 20px;
+	}
+}
